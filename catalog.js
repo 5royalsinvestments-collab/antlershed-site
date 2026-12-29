@@ -7,9 +7,9 @@ window.ANTLER_CATALOG = {
     blurb: "Smooth, quiet horizontal sliding windows for precise, silent shots — a favorite for bowhunters and rifle hunters alike. Insulated, weather-tight, and built to last for generations.",
     features: ["Horizontal sliding windows", "(2) 1×6 shooting shelves", "Upper storage shelving", "All-steel, powder-coated build"],
     items: [
-      { id: "4-6S", size: "4×6", model: "4-6S", price: 2500, weight: "~400 lbs", note: "(1) upper storage shelf" },
-      { id: "5-6S", size: "5×6", model: "5-6S", price: 2850, weight: "~500 lbs", note: "(2) upper storage shelves" },
-      { id: "5-8S", size: "5×8", model: "5-8S", price: 3600, weight: "~600 lbs", note: "(2) upper storage shelves" }
+      { id: "4-6S", size: "4×6", model: "4-6S", price: 2600, weight: "~400 lbs", note: "(1) upper storage shelf" },
+      { id: "5-6S", size: "5×6", model: "5-6S", price: 2975, weight: "~500 lbs", note: "(2) upper storage shelves" },
+      { id: "5-8S", size: "5×8", model: "5-8S", price: 3700, weight: "~600 lbs", note: "(2) upper storage shelves" }
     ]
   },
   drop: {
@@ -19,9 +19,9 @@ window.ANTLER_CATALOG = {
     blurb: "Vertical drop-down windows give you a wide, unobstructed field of view and fast, quiet shot setups. Rugged and sealed against Oklahoma weather.",
     features: ["Vertical drop windows", "(2) 1×6 shooting shelves", "Upper storage shelving", "All-steel, powder-coated build"],
     items: [
-      { id: "4-6D", size: "4×6", model: "4-6D", price: 2600, weight: "~400 lbs", note: "(1) upper storage shelf" },
-      { id: "5-6D", size: "5×6", model: "5-6D", price: 2975, weight: "~500 lbs", note: "(2) upper storage shelves" },
-      { id: "5-8D", size: "5×8", model: "5-8D", price: 3725, weight: "~600 lbs", note: "(2) upper storage shelves" }
+      { id: "4-6D", size: "4×6", model: "4-6D", price: 2700, weight: "~400 lbs", note: "(1) upper storage shelf" },
+      { id: "5-6D", size: "5×6", model: "5-6D", price: 3100, weight: "~500 lbs", note: "(2) upper storage shelves" },
+      { id: "5-8D", size: "5×8", model: "5-8D", price: 3825, weight: "~600 lbs", note: "(2) upper storage shelves" }
     ]
   },
   bowgun: {
@@ -31,10 +31,10 @@ window.ANTLER_CATALOG = {
     blurb: "The do-it-all blind: dedicated bow windows plus gun windows in one combo build, so you're ready for archery and rifle season in the same setup.",
     features: ["Bow windows + gun windows", "Choice of slider or drop gun windows", "(2) 1×6 shooting shelves", "(2) storage shelves"],
     items: [
-      { id: "5-6BGS", size: "5×6", model: "5-6BGS", price: 3250, weight: "~550 lbs", note: "(4) bow windows · Slider gun windows" },
-      { id: "5-6BGD", size: "5×6", model: "5-6BGD", price: 3375, weight: "~550 lbs", note: "(4) bow windows · Drop gun windows" },
-      { id: "5-8BGS", size: "5×8", model: "5-8BGS", price: 3875, weight: "~650 lbs", note: "(6) bow windows · Slider gun windows" },
-      { id: "5-8BGD", size: "5×8", model: "5-8BGD", price: 4000, weight: "~650 lbs", note: "(6) bow windows · Drop gun windows" }
+      { id: "5-6BGS", size: "5×6", model: "5-6BGS", price: 3450, weight: "~550 lbs", note: "(4) bow windows · Slider gun windows" },
+      { id: "5-6BGD", size: "5×6", model: "5-6BGD", price: 3575, weight: "~550 lbs", note: "(4) bow windows · Drop gun windows" },
+      { id: "5-8BGS", size: "5×8", model: "5-8BGS", price: 4100, weight: "~650 lbs", note: "(6) bow windows · Slider gun windows" },
+      { id: "5-8BGD", size: "5×8", model: "5-8BGD", price: 4225, weight: "~650 lbs", note: "(6) bow windows · Drop gun windows" }
     ]
   },
   accessories: {
@@ -47,8 +47,9 @@ window.ANTLER_CATALOG = {
       { id: "5-LSK", size: "5 ft", model: "5-LSK", price: 1175, weight: "Leg & Stair Kit", note: "Staircase, platform, double hand rails, 3×3 legs", image: "images/legkit-premade.jpg" },
       { id: "8-LSK", size: "8 ft", model: "8-LSK", price: 1375, weight: "Leg & Stair Kit", note: "Staircase, platform, double hand rails, 3×3 legs", image: "images/legkit-premade.jpg" },
       { id: "12-LSK", size: "12 ft", model: "12-LSK", price: 1775, weight: "Leg & Stair Kit", note: "Staircase, platform, double hand rails, 3×3 legs", image: "images/legkit-diy.jpg" },
-      { id: "1-SSK", size: "1 ft", model: "1-SSK", price: 375, weight: "Shed Sled", note: "Stubby shed sled on 8' treated 2×6 sleds", image: "images/shedsled.jpg" },
-      { id: "3-SSK", size: "3 ft", model: "3-SSK", price: 800, weight: "Shed Sled", note: "Shed sled on 8' treated 2×6 sleds with ladder", image: "images/shedsled.jpg" }
+      { id: "1-SSK", size: "1 ft", model: "1-SSK", price: 350, weight: "Shed Sled", note: "Stubby shed sled on 8' treated 2×6 sleds", image: "images/shedsled.jpg" },
+      { id: "3-SSK", size: "3 ft", model: "3-SSK", price: 800, weight: "Shed Sled", note: "Shed sled on 8' treated 2×6 sleds with ladder", image: "images/shedsled.jpg" },
+      { id: "4-MSS", size: "4 ft", model: "4-MSS", price: 950, weight: "Metal Shed Sled", note: "All-steel 4' shed sled with attached ladder — built in-house, powder-coated", image: "images/metal-sled.jpg" }
     ]
   },
   feeders: {
